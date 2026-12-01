@@ -2,12 +2,12 @@
 
 A beautiful, responsive counter application built with React and Vite. This project demonstrates fundamental React concepts including state management, event handling, and modern styling techniques.
 
-![CI](https://github.com/code-gamerr/my-react-start/workflows/CI/badge.svg)
-![Deploy](https://github.com/code-gamerr/my-react-start/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)
+![CI](https://github.com/code-gamerr/ReactForge-Day1/workflows/CI/badge.svg)
+![Deploy](https://github.com/code-gamerr/ReactForge-Day1/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)
 
 ## 🚀 Live Demo
 
-Visit the live application: [https://code-gamerr.github.io/my-react-start/](https://code-gamerr.github.io/my-react-start/)
+Visit the live application: [https://code-gamerr.github.io/ReactForge-Day1/](https://code-gamerr.github.io/ReactForge-Day1/)
 
 ## ✨ Features
 
@@ -31,8 +31,8 @@ Visit the live application: [https://code-gamerr.github.io/my-react-start/](http
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/code-gamerr/my-react-start.git
-cd my-react-start
+git clone https://github.com/code-gamerr/ReactForge-Day1.git
+cd ReactForge-Day1
 ```
 
 2. Install dependencies:
