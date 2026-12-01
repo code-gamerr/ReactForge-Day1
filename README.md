@@ -1,70 +1,119 @@
-# Getting Started with Create React App
+# AI Developer Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A beautiful, responsive counter application built with React and Vite. This project demonstrates fundamental React concepts including state management, event handling, and modern styling techniques.
 
-## Available Scripts
+![CI](https://github.com/code-gamerr/ReactForge-Day1/workflows/CI/badge.svg)
+![Deploy](https://github.com/code-gamerr/ReactForge-Day1/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)
 
-In the project directory, you can run:
+## 🚀 Live Demo
 
-### `npm start`
+Visit the live application: [https://code-gamerr.github.io/ReactForge-Day1/](https://code-gamerr.github.io/ReactForge-Day1/)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ✨ Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Interactive Counter**: Increment, decrement, and reset functionality
+- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
+- **Modern UI**: Beautiful gradient backgrounds and smooth animations
+- **Accessible**: Proper ARIA labels and semantic HTML
+- **Fully Tested**: Comprehensive test coverage with Vitest
+- **Type-Safe**: ESLint configured for code quality
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **React 19** - UI library
+- **Vite 6** - Build tool and dev server
+- **Vitest** - Unit testing framework
+- **Testing Library** - React component testing utilities
+- **ESLint** - Code linting
+- **CSS3** - Modern styling with animations and gradients
 
-### `npm run build`
+## 📦 Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repository:
+```bash
+git clone https://github.com/code-gamerr/ReactForge-Day1.git
+cd ReactForge-Day1
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install dependencies:
+```bash
+npm install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Start the development server:
+```bash
+npm run dev
+```
 
-### `npm run eject`
+The app will open at [http://localhost:5173](http://localhost:5173)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🧪 Testing
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Run the test suite:
+```bash
+npm test
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Run tests in watch mode:
+```bash
+npm run test:watch
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🏗️ Build
 
-## Learn More
+Build for production:
+```bash
+npm run build
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Preview the production build:
+```bash
+npm run preview
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📝 Available Scripts
 
-### Code Splitting
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm test` - Run tests
+- `npm run test:watch` - Run tests in watch mode
+- `npm run lint` - Run ESLint
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🔒 Security
 
-### Analyzing the Bundle Size
+This project includes automated security checks:
+- **npm audit** - Dependency vulnerability scanning
+- **Gitleaks** - Secret detection
+- **Semgrep** - Static code analysis
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🚀 Deployment
 
-### Making a Progressive Web App
+The application is automatically deployed to GitHub Pages on every push to the main branch.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+To set up GitHub Pages deployment:
+1. Go to repository Settings → Pages
+2. Set Source to "GitHub Actions"
+3. The app will be deployed automatically on the next push
 
-### Advanced Configuration
+## 📄 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+This project is open source and available under the MIT License.
 
-### Deployment
+## 👨‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Arnav Singh** ([@code-gamerr](https://github.com/code-gamerr))
 
-### `npm run build` fails to minify
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Contributions, issues, and feature requests are welcome!
+
+## 📚 Learning Resources
+
+This project was created as part of the ReactForge learning series. It demonstrates:
+- React hooks (`useState`)
+- Event handling
+- Component composition
+- Responsive design
+- Testing React components
+- Modern build tools (Vite)
